@@ -1,0 +1,77 @@
+{% extends 'main/base.html' %}
+{% block content %}
+<!-- Hero -->
+<section class="bg-gradient-to-r from-primary to-secondary text-white py-20 rounded-lg">
+    <div class="text-center">
+        <h1 class="text-4xl md:text-6xl font-bold mb-6">Learn Quran Online</h1>
+        <p class="text-xl md:text-2xl mb-8">Discover the beauty of the Quran with our expert tutors</p>
+        <div class="flex justify-center gap-4">
+            <a href="#quran-programs" class="bg-white text-primary px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition">Our Programs</a>
+            <a href="/register/" class="border-2 border-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-primary transition">Register Now</a>
+        </div>
+    </div>
+</section>
+
+<!-- Why Choose Us -->
+<section class="py-16 bg-white">
+    <h2 class="text-3xl font-bold text-center text-primary mb-12">Why Choose Us</h2>
+    <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-gray-50 p-8 rounded-lg shadow-sm hover:shadow-md transition">
+            <div class="text-secondary mb-4"><i data-feather="book" class="w-12 h-12"></i></div>
+            <h3 class="text-xl font-bold mb-3">Expert Tutors</h3>
+            <p class="text-gray-600">Learn from qualified teachers with years of experience in Quranic studies.</p>
+        </div>
+        <div class="bg-gray-50 p-8 rounded-lg shadow-sm hover:shadow-md transition">
+            <div class="text-secondary mb-4"><i data-feather="clock" class="w-12 h-12"></i></div>
+            <h3 class="text-xl font-bold mb-3">Flexible Schedule</h3>
+            <p class="text-gray-600">Choose class times that fit your busy schedule, available 24/7.</p>
+        </div>
+        <div class="bg-gray-50 p-8 rounded-lg shadow-sm hover:shadow-md transition">
+            <div class="text-secondary mb-4"><i data-feather="monitor" class="w-12 h-12"></i></div>
+            <h3 class="text-xl font-bold mb-3">Interactive Learning</h3>
+            <p class="text-gray-600">Engaging online platform with multimedia tools for effective learning.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Quran Programs (user content) -->
+<section id="quran-programs" class="py-16 bg-gray-50">
+    <h2 class="text-3xl font-bold text-center text-primary mb-12">Our Quran Programs</h2>
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="bg-white rounded-lg shadow-md hover:shadow-lg p-6 transition">
+            <h3 class="text-xl font-bold mb-3 text-secondary">Online Quran Classes for Kids</h3>
+            <p class="text-gray-600">Online Quran learning course for kids is specially designed for children to start online Quran learning with Tajweed. This course enables children to read Quran with proper Arabic accent. We have expert Quran tutors who are specialised in dealing with kids.</p>
+        </div>
+        <div class="bg-white rounded-lg shadow-md hover:shadow-lg p-6 transition">
+            <h3 class="text-xl font-bold mb-3 text-secondary">Quran Course for Beginners</h3>
+            <p class="text-gray-600">The main aim of this course is that the students who want to start from the beginning should be able to read Quran fluently and accurately with Tajweed rules. This Quran course enables learners to read Quran with proper Arabic accent.</p>
+        </div>
+        <div class="bg-white rounded-lg shadow-md hover:shadow-lg p-6 transition">
+            <h3 class="text-xl font-bold mb-3 text-secondary">Female Quran Teachers for Sisters & Kids</h3>
+            <p class="text-gray-600">We have certified online female teachers to teach Quran and Arabic. Female Quran Teachers are available around the clock to teach children and sisters at their own suitable timings. You can arrange the teacher at your own flexible timings.</p>
+        </div>
+        <div class="bg-white rounded-lg shadow-md hover:shadow-lg p-6 transition">
+            <h3 class="text-xl font-bold mb-3 text-secondary">Online Quran Memorization</h3>
+            <p class="text-gray-600">Learn Quran Academy UK offers intensive online courses of Hifdhul Quran. Children and adults can memorise the Quran with professional Quran male & female teachers. Quran teachers are excellent at helping to memorise the Quran.</p>
+        </div>
+        <div class="bg-white rounded-lg shadow-md hover:shadow-lg p-6 transition">
+            <h3 class="text-xl font-bold mb-3 text-secondary">Online Quran Learning with Tajweed</h3>
+            <p class="text-gray-600">Without applying the rules while reciting you cannot read Quran in the way it was revealed. We offer online Quran classes to learn Quran online with Tajweed. The teachers who teach Tajweed & Qirat are Ijaaza holders and expert in Quran teaching.</p>
+        </div>
+        <div class="bg-white rounded-lg shadow-md hover:shadow-lg p-6 transition">
+            <h3 class="text-xl font-bold mb-3 text-secondary">Best Quran Classes for Special Needs</h3>
+            <p class="text-gray-600">We have specialised Quran teachers who have expertise in dealing with the children who are slow learners. We have a very successful rate of teaching Qur’an online to those children who have special needs. We make the classes interesting for Quran learning.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Registration CTA simplified: link to register page -->
+<section id="register-cta" class="py-16 bg-gradient-to-r from-primary to-secondary text-white rounded-lg">
+    <div class="text-center">
+        <h2 class="text-3xl font-bold mb-6">Start Your Quran Journey Today</h2>
+        <p class="text-xl mb-8">Join thousands of students learning the Quran online with us</p>
+        <a href="/register/" class="inline-block bg-white text-primary px-6 py-3 rounded-full font-semibold">Register Now</a>
+    </div>
+</section>
+
+{% endblock %}
